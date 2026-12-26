@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:"
+    />
+    <title>小说关系图谱 · 米默小说</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="graph.js"></script>
+    <script defer src="topology.js"></script>
+    <script defer src="sample.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="brand">米默小说　/　旧稿体检</p>
+          <h1>小说关系图谱</h1>
+        </div>
+        <div class="actions">
+          <button id="reset">恢复示例</button><button id="download">下载示例 JSON</button>
+          <input hidden type="file" id="file" accept=".json,application/json" />
+          <button id="open" class="primary">打开本地 JSON</button>
+        </div>
+      </header>
+      <noscript>请启用 JavaScript 查看图谱。</noscript>
+      <p id="error" role="alert"></p>
+      <section class="panel">
+        <div class="ck-panel-head">
+          <h2 id="title"></h2>
+          <div class="ck-filter-pills" role="group" aria-label="筛选节点">
+            <button data-filter="all">全部</button>
+            <button data-filter="character">仅看人物</button>
+            <button data-filter="item">人物与物品</button>
+            <button data-filter="world">人物与世界设定</button>
+          </div>
+        </div>
+        <div class="ck-topo-layout">
+          <div>
+            <div class="ck-topology-canvas" id="canvas"></div>
+            <p class="legend">
+              <span>明确关系</span><span>推断关系</span>悬停查看连线，点击节点锁定，点击空白处取消。
+            </p>
+          </div>
+          <aside
+            aria-label="节点详情"
+            aria-live="polite"
+            id="inspector"
+            class="ck-topology-inspector"
+          ></aside>
+        </div>
+      </section>
+      <footer>文件只在浏览器中读取。请使用结构化图谱 JSON，小说正文无法直接打开。</footer>
+    </main>
+  </body>
+</html>

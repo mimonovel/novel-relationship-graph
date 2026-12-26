@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 724" class="ck-topology-svg" role="group" aria-label="小说关系图谱" font-family="system-ui,sans-serif">
+      <defs>
+        <pattern id="ck-dots-1" width="24" height="24" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#173f35" fill-opacity="0.08"/>
+        </pattern>
+      </defs>
+      <rect class="ck-bg-hit" width="940" height="724" rx="16" fill="#f3efe6"/>
+      <rect class="ck-bg-hit" width="940" height="724" rx="16" fill="url(#ck-dots-1)"/>
+      
+      <g class="ck-band">
+        <rect x="14" y="22.0" width="912" height="114.0" rx="14" fill="#fbf9f4" fill-opacity="0.58" stroke="#173f35" stroke-opacity="0.09"/>
+        <text x="28" y="43.0" font-size="11.5" font-weight="700" fill="#52605a">势力 · 地点 · 规则（3）</text>
+      </g>
+      <g class="ck-band">
+        <rect x="14" y="154.0" width="912" height="396.0" rx="14" fill="#fbf9f4" fill-opacity="0.58" stroke="#173f35" stroke-opacity="0.09"/>
+        <text x="28" y="175.0" font-size="11.5" font-weight="700" fill="#52605a">核心人物关系网（4）</text>
+      </g>
+      <g class="ck-band">
+        <rect x="14" y="568.0" width="912" height="114.0" rx="14" fill="#fbf9f4" fill-opacity="0.58" stroke="#173f35" stroke-opacity="0.09"/>
+        <text x="28" y="589.0" font-size="11.5" font-weight="700" fill="#52605a">关键物品与线索道具（2）</text>
+      </g>
+      <g class="ck-edges-layer">
+        <g class="ck-edge" data-source="lin" data-target="he" data-inferred="0" data-char="1" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 470.0 332.0 C 470.0 301.8, 470.0 290.2, 470.0 260.0" fill="none" stroke="#1e5245" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="442.0" y="286.0" width="56.0" height="20" rx="10" fill="#fbf9f4" stroke="#1e5245" stroke-opacity="0.45"/>
+                   <text x="470.0" y="299.5" text-anchor="middle" font-size="10.5" fill="#21302b">约定接应</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="lin" data-target="yu" data-inferred="0" data-char="1" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 470.0 362.0 Q 623.7 369.6 764.4 431.7" fill="none" stroke="#1e5245" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="592.4" y="373.2" width="56.0" height="20" rx="10" fill="#fbf9f4" stroke="#1e5245" stroke-opacity="0.45"/>
+                   <text x="620.4" y="386.7" text-anchor="middle" font-size="10.5" fill="#21302b">委托修表</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="lin" data-target="xu" data-inferred="0" data-char="1" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 470.0 362.0 Q 316.3 369.6 175.6 431.7" fill="none" stroke="#1e5245" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="296.6" y="373.2" width="46.0" height="20" rx="10" fill="#fbf9f4" stroke="#1e5245" stroke-opacity="0.45"/>
+                   <text x="319.6" y="386.7" text-anchor="middle" font-size="10.5" fill="#21302b">同窗</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="yu" data-target="watch" data-inferred="0" data-char="0" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 764.4 461.7 C 764.4 520.6, 555.0 543.1, 555.0 602.0" fill="none" stroke="#9c6b3b" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="636.7" y="521.9" width="46.0" height="20" rx="10" fill="#fbf9f4" stroke="#9c6b3b" stroke-opacity="0.45"/>
+                   <text x="659.7" y="535.4" text-anchor="middle" font-size="10.5" fill="#21302b">携带</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="lin" data-target="table" data-inferred="0" data-char="0" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 470.0 392.0 C 470.0 480.2, 385.0 513.8, 385.0 602.0" fill="none" stroke="#9c6b3b" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="404.5" y="487.0" width="46.0" height="20" rx="10" fill="#fbf9f4" stroke="#9c6b3b" stroke-opacity="0.45"/>
+                   <text x="427.5" y="500.5" text-anchor="middle" font-size="10.5" fill="#21302b">保管</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="xu" data-target="guild" data-inferred="0" data-char="0" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 175.6 401.7 C 175.6 281.7, 300.0 236.0, 300.0 116.0" fill="none" stroke="#9c6b3b" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="214.8" y="248.9" width="46.0" height="20" rx="10" fill="#fbf9f4" stroke="#9c6b3b" stroke-opacity="0.45"/>
+                   <text x="237.8" y="262.4" text-anchor="middle" font-size="10.5" fill="#21302b">曾效力</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="he" data-target="tower" data-inferred="0" data-char="0" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 470.0 200.0 C 470.0 164.7, 470.0 151.3, 470.0 116.0" fill="none" stroke="#9c6b3b" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="442.0" y="148.0" width="56.0" height="20" rx="10" fill="#fbf9f4" stroke="#9c6b3b" stroke-opacity="0.45"/>
+                   <text x="470.0" y="161.5" text-anchor="middle" font-size="10.5" fill="#21302b">接应地点</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="yu" data-target="rule" data-inferred="0" data-char="0" style="opacity: 0.78;">
+          <path class="ck-edge-path" d="M 764.4 401.7 C 764.4 281.7, 640.0 236.0, 640.0 116.0" fill="none" stroke="#9c6b3b" stroke-width="1.6"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="674.2" y="248.9" width="56.0" height="20" rx="10" fill="#fbf9f4" stroke="#9c6b3b" stroke-opacity="0.45"/>
+                   <text x="702.2" y="262.4" text-anchor="middle" font-size="10.5" fill="#21302b">参与起草</text>
+                 </g>
+        </g>
+        <g class="ck-edge" data-source="he" data-target="xu" data-inferred="1" data-char="1" style="opacity: 0.6;">
+          <path class="ck-edge-path" d="M 470.0 260.0 C 470.0 319.5, 175.6 342.2, 175.6 401.7" fill="none" stroke="#8b9892" stroke-width="1.6" stroke-dasharray="5 4"/>
+          <g class="ck-edge-label" style="display: inline;">
+                   <rect x="294.8" y="320.9" width="56.0" height="20" rx="10" fill="#fbf9f4" stroke="#8b9892" stroke-opacity="0.45"/>
+                   <text x="322.8" y="334.4" text-anchor="middle" font-size="10.5" fill="#21302b">暗中联络</text>
+                 </g>
+        </g></g>
+      <g class="ck-nodes-layer">
+        <g class="ck-node" data-node-id="guild" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="引航会" aria-pressed="false">
+          <rect class="ck-node-box" x="226.0" y="56.0" width="148" height="60" rx="14" fill="#f6f3fa" stroke="#664985" stroke-width="1.6"/>
+          <rect x="234.0" y="63.0" width="30" height="16" rx="8" fill="#664985"/>
+          <text x="249.0" y="74.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">势力</text>
+          
+          <text x="236.0" y="96.0" font-size="13.5" font-weight="700" fill="#2b1d3b">引航会</text>
+          <text x="236.0" y="109.0" font-size="9.5" fill="#5b6963">旧时领航组织</text>
+        </g>
+        <g class="ck-node" data-node-id="tower" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="白沙灯塔" aria-pressed="false">
+          <rect class="ck-node-box" x="396.0" y="56.0" width="148" height="60" rx="14" fill="#f3f8f6" stroke="#2c6d5c" stroke-width="1.6"/>
+          <rect x="404.0" y="63.0" width="30" height="16" rx="8" fill="#2c6d5c"/>
+          <text x="419.0" y="74.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">地点</text>
+          
+          <text x="406.0" y="96.0" font-size="13.5" font-weight="700" fill="#15362d">白沙灯塔</text>
+          <text x="406.0" y="109.0" font-size="9.5" fill="#5b6963">西岸礁石上</text>
+        </g>
+        <g class="ck-node" data-node-id="rule" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="午夜禁航令" aria-pressed="false">
+          <rect class="ck-node-box" x="566.0" y="56.0" width="148" height="60" rx="14" fill="#f4f6f9" stroke="#355b7d" stroke-width="1.6"/>
+          <rect x="574.0" y="63.0" width="30" height="16" rx="8" fill="#355b7d"/>
+          <text x="589.0" y="74.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">词条</text>
+          
+          <text x="576.0" y="96.0" font-size="13.5" font-weight="700" fill="#1a2f42">午夜禁航令</text>
+          <text x="576.0" y="109.0" font-size="9.5" fill="#5b6963">港口规章</text>
+        </g>
+        <g class="ck-node" data-node-id="lin" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="林澜" aria-pressed="false">
+          <rect class="ck-node-box" x="396.0" y="332.0" width="148" height="60" rx="14" fill="#fbf9f4" stroke="#173f35" stroke-width="1.6"/>
+          <rect x="404.0" y="339.0" width="30" height="16" rx="8" fill="#173f35"/>
+          <text x="419.0" y="350.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">人物</text>
+          <rect x="498.0" y="339.0" width="38" height="16" rx="8" fill="#a0392b"/>
+                 <text x="517.0" y="350.5" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">秘×1</text>
+          <text x="406.0" y="372.0" font-size="13.5" font-weight="700" fill="#17231f">林澜</text>
+          <text x="406.0" y="385.0" font-size="9.5" fill="#5b6963">代班守塔人</text>
+        </g>
+        <g class="ck-node" data-node-id="he" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="何舟" aria-pressed="false">
+          <rect class="ck-node-box" x="396.0" y="200.0" width="148" height="60" rx="14" fill="#fbf9f4" stroke="#173f35" stroke-width="1.6"/>
+          <rect x="404.0" y="207.0" width="30" height="16" rx="8" fill="#173f35"/>
+          <text x="419.0" y="218.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">人物</text>
+          <rect x="498.0" y="207.0" width="38" height="16" rx="8" fill="#a0392b"/>
+                 <text x="517.0" y="218.5" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">秘×1</text>
+          <text x="406.0" y="240.0" font-size="13.5" font-weight="700" fill="#17231f">何舟</text>
+          <text x="406.0" y="253.0" font-size="9.5" fill="#5b6963">渡船船长</text>
+        </g>
+        <g class="ck-node" data-node-id="yu" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="余秋" aria-pressed="false">
+          <rect class="ck-node-box" x="690.4" y="401.7" width="148" height="60" rx="14" fill="#fbf9f4" stroke="#173f35" stroke-width="1.6"/>
+          <rect x="698.4" y="408.7" width="30" height="16" rx="8" fill="#173f35"/>
+          <text x="713.4" y="420.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">人物</text>
+          
+          <text x="700.4" y="441.7" font-size="13.5" font-weight="700" fill="#17231f">余秋</text>
+          <text x="700.4" y="454.7" font-size="9.5" fill="#5b6963">修表师</text>
+        </g>
+        <g class="ck-node" data-node-id="xu" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="徐望" aria-pressed="false">
+          <rect class="ck-node-box" x="101.6" y="401.7" width="148" height="60" rx="14" fill="#fbf9f4" stroke="#173f35" stroke-width="1.6"/>
+          <rect x="109.6" y="408.7" width="30" height="16" rx="8" fill="#173f35"/>
+          <text x="124.6" y="420.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">人物</text>
+          <rect x="203.6" y="408.7" width="38" height="16" rx="8" fill="#a0392b"/>
+                 <text x="222.6" y="420.2" text-anchor="middle" font-size="9" font-weight="700" fill="#fff">秘×1</text>
+          <text x="111.6" y="441.7" font-size="13.5" font-weight="700" fill="#17231f">徐望</text>
+          <text x="111.6" y="454.7" font-size="9.5" fill="#5b6963">港务员</text>
+        </g>
+        <g class="ck-node" data-node-id="table" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="潮汐表" aria-pressed="false">
+          <rect class="ck-node-box" x="311.0" y="602.0" width="148" height="60" rx="14" fill="#fff9ef" stroke="#b56727" stroke-width="1.6"/>
+          <rect x="319.0" y="609.0" width="30" height="16" rx="8" fill="#b56727"/>
+          <text x="334.0" y="620.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">物品</text>
+          
+          <text x="321.0" y="642.0" font-size="13.5" font-weight="700" fill="#3d2410">潮汐表</text>
+          <text x="321.0" y="655.0" font-size="9.5" fill="#5b6963">多出一道蓝线</text>
+        </g>
+        <g class="ck-node" data-node-id="watch" style="cursor: pointer; opacity: 1;" tabindex="0" role="button" aria-label="黄铜怀表" aria-pressed="false">
+          <rect class="ck-node-box" x="481.0" y="602.0" width="148" height="60" rx="14" fill="#fff9ef" stroke="#b56727" stroke-width="1.6"/>
+          <rect x="489.0" y="609.0" width="30" height="16" rx="8" fill="#b56727"/>
+          <text x="504.0" y="620.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#fbf9f4">物品</text>
+          
+          <text x="491.0" y="642.0" font-size="13.5" font-weight="700" fill="#3d2410">黄铜怀表</text>
+          <text x="491.0" y="655.0" font-size="9.5" fill="#5b6963">表背刻有潮线</text>
+        </g></g>
+      <text class="ck-hint" x="470" y="712" text-anchor="middle" font-size="11.5" fill="#52605a">9 个节点 · 9 条连线</text>
+    </svg>

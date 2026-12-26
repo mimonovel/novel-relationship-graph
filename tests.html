@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <title>关系图谱 · 浏览器测试</title>
+  <h1>关系图谱测试</h1>
+  <ol id="log"></ol>
+  <p id="report">测试中…</p>
+  <script src="graph.js"></script>
+  <script src="topology.js"></script>
+  <script src="sample.js"></script>
+  <script src="app.js"></script>
+  <script>
+    "use strict";
+    let count = 0,
+      failures = 0;
+    function test(name, fn) {
+      const li = document.createElement("li");
+      count++;
+      try {
+        fn();
+        li.textContent = "通过 · " + name;
+      } catch (e) {
+        failures++;
+        li.textContent = "失败 · " + name + " · " + e.message;
+        li.style.color = "red";
+      }
+      document.querySelector("#log").append(li);
+    }
+    function assert(value) {
+      if (!value) throw Error("断言失败");
+    }
+    function rejects(data) {
+      try {
+        readGraph(data);
+      } catch (e) {
+        return;
+      }
+      throw Error("应拒绝无效输入");
+    }
+    const graph = readGraph(sampleGraph);
+    const canvas = document.createElement("div"),
+      inspector = document.createElement("aside");
+    const people = document.createElement("button");
+    people.dataset.filter = "character";
+    const load = createViewer(canvas, inspector, document.createElement("h2"), [people]);
+    test("五类节点与推断连线", () => {
+      load(sampleGraph);
+      assert(canvas.querySelectorAll(".ck-node").length === 9);
+      assert(canvas.querySelectorAll("path[stroke-dasharray]").length === 1);
+      assert(inspector.textContent.includes("倒着走"));
+    });
+    test("点击锁定与空白取消", () => {
+      load(sampleGraph);
+      const watch = canvas.querySelector('[data-node-id="watch"]');
+      watch.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+      assert(
+        watch.getAttribute("aria-pressed") === "true" && inspector.textContent.includes("缺少表针"),
+      );
+      canvas.querySelector(".ck-bg-hit").dispatchEvent(new MouseEvent("click", { bubbles: true }));
+      assert(watch.getAttribute("aria-pressed") === "false");
+    });
+    test("键盘选择和筛选重置", () => {
+      load(sampleGraph);
+      canvas
+        .querySelector('[data-node-id="guild"]')
+        .dispatchEvent(new KeyboardEvent("keydown", { key: "Enter" }));
+      assert(inspector.textContent.includes("钟表暗号"));
+      people.click();
+      assert(
+        canvas.querySelectorAll(".ck-node").length === 4 && !inspector.textContent.includes("钟表暗号"),
+      );
+      assert(
+        filterGraph(graph, "item").nodes.length === 6 && filterGraph(graph, "world").nodes.length === 7,
+      );
+    });
+    test("相同节点对合并连线，明确关系优先", () => {
+      const a = { source: "a", target: "b", label: "怀疑", confidence: "inferred" };
+      const b = { source: "b", target: "a", label: "认识", confidence: "explicit" };
+      for (const edges of [
+        [a, b],
+        [b, a],
+      ]) {
+        const merged = collapseVisualEdges(edges);
+        assert(merged.length === 1 && merged[0].label === "认识");
+      }
+    });
+    test("通过 entityId 读取旧稿体检档案", () => {
+      load({
+        topology: {
+          nodes: [{ id: "character:x", label: "甲", kind: "character", entityId: "x" }],
+          edges: [],
+        },
+        characters: [{ id: "x", knows: ["证词"] }],
+      });
+      assert(inspector.textContent.includes("证词"));
+    });
+    test("重复 ID、无效类型、缺失端点与自环", () => {
+      const n = sampleGraph.nodes[0];
+      rejects({ nodes: [n, n], edges: [] });
+      rejects({ nodes: [{ ...n, kind: "constructor" }], edges: [] });
+      for (const target of ["missing", n.id])
+        rejects({ nodes: [n], edges: [{ source: n.id, target }] });
+    });
+    test("外部文本仅按文字显示", () => {
+      load({
+        nodes: [
+          {
+            id: 'x" <',
+            kind: "character",
+            label: "<b>甲</b>",
+            avatarColor: '" /><image />',
+            infoGapCount: "<image/>",
+          },
+        ],
+        edges: [],
+      });
+      assert(
+        !canvas.querySelector("image,b") &&
+          !inspector.querySelector("b") &&
+          inspector.textContent.includes("<b>甲</b>"),
+      );
+    });
+    test("密集布局与空筛选", () => {
+      const nodes = Array.from({ length: 26 }, (_, i) => ({
+        id: "c" + i,
+        label: "人物" + i,
+        kind: "character",
+      }));
+      load({
+        nodes,
+        edges: nodes.slice(1).map((n) => ({ source: "c0", target: n.id, label: "认识" })),
+      });
+      assert(canvas.querySelectorAll(".ck-node").length === 26 && !canvas.innerHTML.includes("NaN"));
+      load({ nodes: [{ id: "i", kind: "item", label: "表" }], edges: [] });
+      people.click();
+      assert(!canvas.querySelector("svg") && !inspector.textContent);
+    });
+    document.getElementById("report").textContent = count - failures + " / " + count + " 通过";
+  </script>
+</html>
